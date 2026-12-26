@@ -17,13 +17,6 @@ All my [Dalamud](https://github.com/goatcorp/Dalamud) plugins for Final Fantasy 
    ```
 3. Type `/xlplugins`, search for the plugin and install it.
 
-## Testing versions
-
-New versions come out as a testing version first. To get them:
-
-1. In `/xlsettings` under **Experimental**, turn on **Get plugin testing builds**.
-2. In `/xlplugins` under **Installed Plugins**, right-click the plugin and choose **Receive plugin testing versions**.
-
 ## License
 
 [MIT](LICENSE). Final Fantasy XIV is a trademark of Square Enix. This project is not affiliated with Square Enix.
