@@ -1,7 +1,7 @@
 # Written by Claude, Anthropic's AI model. See README.md.
 #
 # Once an hour, and when the list of plugins changes, copies the newest versions
-# of all plugins into repo.json.
+# of all plugins into repo.json and publishes it at https://fruct1s.github.io/repo.json.
 name: Update repo.json
 
 on:
@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency: repo-json
 
@@ -29,5 +30,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add repo.json
-          git diff --cached --quiet || git commit -m "Update repo.json"
+          git diff --cached --quiet && exit 0
+          git commit -m "Update repo.json"
           git push
+          # GitHub doesn't publish the website by itself after a push from a workflow.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

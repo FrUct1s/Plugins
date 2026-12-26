@@ -13,7 +13,7 @@ All my [Dalamud](https://github.com/goatcorp/Dalamud) plugins for Final Fantasy 
 1. In the game, type `/xlsettings` and open the **Experimental** tab.
 2. Under **Custom Plugin Repositories**, add this address, press **+** and save:
    ```
-   https://raw.githubusercontent.com/FrUct1s/DalamudPlugins/main/repo.json
+   https://fruct1s.github.io/repo.json
    ```
 3. Type `/xlplugins`, search for the plugin and install it.
 
