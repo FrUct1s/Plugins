@@ -38,7 +38,7 @@
     "Changelog": "New: a softly glowing border around items you don't have yet, in bags, shops and on the market board (on by default). New color for check marks: rainbow. Settings: /bagcheckmarks\n",
     "AssemblyVersion": "1.2.0.0",
     "DalamudApiLevel": 15,
-    "DownloadCount": 1,
+    "DownloadCount": 11,
     "LastUpdate": 1798277826,
     "DownloadLinkInstall": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.0.0/latest.zip",
