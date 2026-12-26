@@ -1,7 +1,7 @@
 # Written by Claude, Anthropic's AI model. See README.md.
 #
 # Once an hour, and when the list of plugins changes, copies the newest versions
-# of all plugins into repo.json and publishes it at https://fruct1s.github.io/repo.json.
+# of all plugins into repo.json and publishes it at https://fruct1s.github.io/Plugins/repo.json.
 name: Update repo.json
 
 on:
