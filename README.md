@@ -1,14 +1,14 @@
 # FrUct1s' Dalamud plugins
 
-All my [Dalamud](https://github.com/goatcorp/Dalamud) plugins for Final Fantasy XIV. Add one address, and they all show up in the plugin installer.
+All my [Dalamud](https://github.com/goatcorp/Dalamud) plugins for Final Fantasy XIV. Add one address, and they all show up in the plugin installer. There is also one [plugin for ACT](#act-plugin), which is installed differently.
 
 | | Plugin | What it does |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/icon.png" width="64" alt=""> | [BagCheckmarks](https://github.com/FrUct1s/BagCheckmarks) | Marks items in bags, shops and the market board: a check mark if you already have them, a glowing border if you don't. |
 
-> **Written by AI:** the plugins, their documentation and this repository were written by Claude, Anthropic's AI model, at the request of [FrUct1s](https://github.com/FrUct1s).
+> **Written by AI:** the plugins, their documentation and this repository were written by Claude, Anthropic's AI model, at the request of [FrUct1s](https://github.com/FrUct1s). In the ACT plugin, that is only true for the changes to the original.
 
-## Install
+## Install the Dalamud plugins
 
 1. In the game, type `/xlsettings` and open the **Experimental** tab.
 2. Under **Custom Plugin Repositories**, add this address, press **+** and save:
@@ -17,10 +17,20 @@ All my [Dalamud](https://github.com/goatcorp/Dalamud) plugins for Final Fantasy 
    ```
 3. Type `/xlplugins`, search for the plugin and install it.
 
+## ACT plugin
+
+This one is **not a Dalamud plugin**. It runs in [Advanced Combat Tracker](https://advancedcombattracker.com/), next to the game, and doesn't show up in the plugin installer.
+
+| | Plugin | What it does |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/FrUct1s/Triggernometry/main/Fork/images/icon.png" width="64" alt=""> | [Triggernometry, FrUct1s' fork](https://github.com/FrUct1s/Triggernometry) | [MnFeN's Triggernometry](https://github.com/MnFeN/Triggernometry) with regular expressions in substitutions, on/off, sorting and filtering in the substitution list, and a language that stays after a restart. |
+
+Download and instructions are on [its page](https://github.com/FrUct1s/Triggernometry#install).
+
 ## License
 
-[MIT](LICENSE). Final Fantasy XIV is a trademark of Square Enix. This project is not affiliated with Square Enix.
+[MIT](LICENSE). Triggernometry has its own [license](https://github.com/FrUct1s/Triggernometry/blob/main/LICENSE). Final Fantasy XIV is a trademark of Square Enix. This project is not affiliated with Square Enix.
 
 ---
 
-Source on GitHub: [FrUct1s/Plugins](https://github.com/FrUct1s/Plugins) · [FrUct1s/BagCheckmarks](https://github.com/FrUct1s/BagCheckmarks)
+Source on GitHub: [FrUct1s/Plugins](https://github.com/FrUct1s/Plugins) · [FrUct1s/BagCheckmarks](https://github.com/FrUct1s/BagCheckmarks) · [FrUct1s/Triggernometry](https://github.com/FrUct1s/Triggernometry)
