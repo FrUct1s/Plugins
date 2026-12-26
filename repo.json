@@ -8,11 +8,9 @@
     "RepoUrl": "https://github.com/FrUct1s/BagCheckmarks",
     "IconUrl": "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/icon.png",
     "ImageUrls": [
-      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/inventory-golden.png",
+      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/overview.png",
       "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/shop-golden.png",
-      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/inventory-green.png",
-      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/shop-green.png",
-      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/market-board.png"
+      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/shop-green.png"
     ],
     "ApplicableVersion": "any",
     "Tags": [
@@ -38,15 +36,15 @@
     "Changelog": "New: a softly glowing border around items you don't have yet, in bags, shops and on the market board (on by default). New color for check marks: rainbow. Settings: /bagcheckmarks\n",
     "AssemblyVersion": "1.2.0.0",
     "DalamudApiLevel": 15,
-    "DownloadCount": 15,
+    "DownloadCount": 16,
     "LastUpdate": 1798277826,
     "DownloadLinkInstall": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "1.2.2.0",
+    "TestingAssemblyVersion": "1.2.3.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "In bags, the glowing border is now behind the item count and has a thin, faint line at the bottom, so the number is easy to read.\n"
+    "TestingChangelog": "In bags, the glowing border is now behind the item count and has a thin, faint line at the bottom, so the number is easy to read. New pictures of all colors in the plugin installer.\n"
   }
 ]
