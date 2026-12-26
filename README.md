@@ -20,3 +20,7 @@ All my [Dalamud](https://github.com/goatcorp/Dalamud) plugins for Final Fantasy 
 ## License
 
 [MIT](LICENSE). Final Fantasy XIV is a trademark of Square Enix. This project is not affiliated with Square Enix.
+
+---
+
+Source on GitHub: [FrUct1s/Plugins](https://github.com/FrUct1s/Plugins) · [FrUct1s/BagCheckmarks](https://github.com/FrUct1s/BagCheckmarks)
