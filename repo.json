@@ -1,0 +1,49 @@
+[
+  {
+    "Author": "FrUct1s",
+    "Name": "BagCheckmarks",
+    "InternalName": "BagCheckmarks",
+    "Punchline": "Marks items in bags, shops and the market board: a check mark if you already have them, a glowing border if you don't.",
+    "Description": "Shows the game's own golden check mark on every item your character has already obtained or registered: minions, mounts, emotes, orchestrion rolls, Triple Triad cards, hairstyles, fashion accessories, facewear, framer's kits, folklore books and similar. Those you don't have yet get a softly glowing border.\n\nWorks in your inventory (all three layouts), chocobo saddlebags, retainer inventories and the free company chest. Shops too. On the market board, only the border is added, because the game has its own check marks there.\n\nType /bagcheckmarks for the settings: golden, green or rainbow for the check mark and the border, and where to show them.\n\nThe plugin only reads and draws. It never uses, buys, moves, sells or discards an item.\n\nMore plugins and the address to install them all: github.com/FrUct1s/DalamudPlugins\n\nThis plugin was written by Claude, Anthropic's AI model, at the request of FrUct1s.",
+    "RepoUrl": "https://github.com/FrUct1s/BagCheckmarks",
+    "IconUrl": "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/inventory-golden.png",
+      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/shop-golden.png",
+      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/inventory-green.png",
+      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/shop-green.png",
+      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/company-chest.png"
+    ],
+    "ApplicableVersion": "any",
+    "Tags": [
+      "inventory",
+      "saddlebag",
+      "retainer",
+      "company chest",
+      "shop",
+      "market board",
+      "collectibles",
+      "minion",
+      "mount",
+      "emote",
+      "orchestrion",
+      "unlocked",
+      "checkmark"
+    ],
+    "CategoryTags": [
+      "inventory",
+      "ui"
+    ],
+    "AcceptsFeedback": false,
+    "Changelog": "New: a softly glowing border around items you don't have yet, in bags, shops and on the market board (on by default). New color for check marks: rainbow. Settings: /bagcheckmarks\n",
+    "AssemblyVersion": "1.2.0.0",
+    "DalamudApiLevel": 15,
+    "DownloadCount": 10,
+    "LastUpdate": 1798277826,
+    "DownloadLinkInstall": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.0.0/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
