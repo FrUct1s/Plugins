@@ -36,7 +36,7 @@
     "Changelog": "In bags, the glowing border is now behind the item count and has a thin, faint line at the bottom, so the number is easy to read. New pictures of all colors in the plugin installer.\n",
     "AssemblyVersion": "1.2.3.0",
     "DalamudApiLevel": 15,
-    "DownloadCount": 27,
+    "DownloadCount": 29,
     "LastUpdate": 1798279790,
     "DownloadLinkInstall": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
