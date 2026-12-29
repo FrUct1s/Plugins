@@ -11,7 +11,7 @@ All my **[Dalamud](https://github.com/goatcorp/Dalamud)** plugins for Final Fant
 | <img src="https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/icon.png" width="64" alt=""> | **[BagCheckmarks](https://github.com/FrUct1s/BagCheckmarks)** | Marks items in bags, shops and the market board: a **check mark** if you already have them, a **glowing border** if you don't.<br><a href="https://github.com/FrUct1s/BagCheckmarks/releases"><img src="https://img.shields.io/github/downloads/FrUct1s/BagCheckmarks/total?label=downloads&color=2ea44f" alt="Number of downloads"></a> |
 
 > [!NOTE]
-> **AI declaration: [Copilot](https://ai-declaration.md/).** Claude, Anthropic's AI model, writes the code and the texts and makes the images. I, **[FrUct1s](https://github.com/FrUct1s)**, plan, review, test, assess and improve the plugins myself. In the ACT plugin, this is only about my changes to the original.
+> **AI ([Copilot](https://ai-declaration.md/)):** Claude helps with the code + images and **[FrUct1s](https://github.com/FrUct1s)** plans, reviews and tests. In the ACT plugin, this is only about the changes to the original.
 
 ## Install the Dalamud plugins
 

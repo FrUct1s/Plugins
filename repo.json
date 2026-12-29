@@ -4,7 +4,7 @@
     "Name": "BagCheckmarks",
     "InternalName": "BagCheckmarks",
     "Punchline": "Marks items in bags, shops and the market board: a check mark if you already have them, a glowing border if you don't.",
-    "Description": "For minions, mounts, emotes, cards, orchestrion rolls and everything else you unlock once. Works in all bags, the company chest, shops and on the market board.\n\nAI (Copilot): Claude writes the code and made the images. FrUct1s plans, reviews and tests.",
+    "Description": "For minions, mounts, emotes, cards, orchestrion rolls and everything else you unlock once. Works in all bags, the company chest, shops and on the market board.\n\nAI (Copilot): Claude helps with the code + images and FrUct1s plans, reviews and tests.",
     "RepoUrl": "https://github.com/FrUct1s/BagCheckmarks",
     "IconUrl": "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/icon.png",
     "ImageUrls": [
@@ -30,19 +30,16 @@
       "inventory",
       "ui"
     ],
-    "AcceptsFeedback": false,
-    "Changelog": "In bags, the glowing border is now behind the item count and has a thin, faint line at the bottom, so the number is easy to read. New pictures of all colors in the plugin installer.\n",
-    "AssemblyVersion": "1.2.3.0",
+    "AcceptsFeedback": true,
+    "Changelog": "Needs less processing power. Use Dalamud's unlock event instead of a timer.\n",
+    "AssemblyVersion": "1.2.10.0",
     "DalamudApiLevel": 15,
-    "DownloadCount": 38,
-    "LastUpdate": 1798279790,
-    "DownloadLinkInstall": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.8.0/latest.zip",
+    "DownloadCount": 45,
+    "LastUpdate": 1798535479,
+    "DownloadLinkInstall": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.10.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.10.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.10.0/latest.zip",
     "IsHide": false,
-    "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "1.2.8.0",
-    "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "Needs less processing power. Shorter description, one picture of everything and an AI declaration in the plugin installer.\n"
+    "IsTestingExclusive": false
   }
 ]
