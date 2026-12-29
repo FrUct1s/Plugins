@@ -40,8 +40,11 @@
     "LastUpdate": 1798279790,
     "DownloadLinkInstall": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.4.0/latest.zip",
     "IsHide": false,
-    "IsTestingExclusive": false
+    "IsTestingExclusive": false,
+    "TestingAssemblyVersion": "1.2.4.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingChangelog": "Needs less processing power: the plugin now remembers what it found out about your items instead of checking everything again for every frame, and does nothing for closed windows and unused rows.\n"
   }
 ]
