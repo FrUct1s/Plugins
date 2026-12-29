@@ -1,7 +1,5 @@
 """Writes repo.json, the file Dalamud reads when someone adds this repository.
 
-AI declaration: Copilot. Claude (Anthropic) writes, FrUct1s plans, reviews and tests. See README.md.
-
 For every plugin in plugins.txt, it combines <Name>/<Name>.json (name, description, icon and
 so on) from the plugin's own repository with the GitHub releases there: the newest release for
 everyone, and the newest pre-release for people who chose testing versions in the installer.
