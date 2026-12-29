@@ -1,13 +1,13 @@
 # Written by Claude, Anthropic's AI model. See README.md.
 #
-# Once a day, and after every change, builds the website https://fruct1s.github.io/Plugins/
+# Once an hour, and after every change, builds the website https://fruct1s.github.io/Plugins/
 # with a fresh repo.json: the newest versions and download counts of all plugins.
 # It publishes the result directly, without a commit.
 name: Publish the plugin list
 
 on:
   schedule:
-    - cron: "41 5 * * *"
+    - cron: "41 * * * *"
   push:
     branches: [main]
   # GitHub's own website build, if it is on, would publish the repo.json from the repository.
@@ -19,7 +19,7 @@ permissions:
   contents: read
   pages: write
   id-token: write # publish the website
-  actions: write # keep the daily run alive
+  actions: write # keep the hourly run alive
 
 concurrency: repo-json
 
