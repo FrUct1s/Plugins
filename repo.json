@@ -4,13 +4,11 @@
     "Name": "BagCheckmarks",
     "InternalName": "BagCheckmarks",
     "Punchline": "Marks items in bags, shops and the market board: a check mark if you already have them, a glowing border if you don't.",
-    "Description": "Shows the game's own golden check mark on every item your character has already obtained or registered: minions, mounts, emotes, orchestrion rolls, Triple Triad cards, hairstyles, fashion accessories, facewear, framer's kits, folklore books and similar. Those you don't have yet get a softly glowing border.\n\nWorks in your inventory (all three layouts), chocobo saddlebags, retainer inventories and the free company chest. Shops too. On the market board, only the border is added, because the game has its own check marks there.\n\nType /bagcheckmarks for the settings: golden, green or rainbow for the check mark and the border, and where to show them.\n\nThe plugin only reads and draws. It never uses, buys, moves, sells or discards an item.\n\nMore plugins and the address to install them all: github.com/FrUct1s/Plugins\n\nThis plugin was written by Claude, Anthropic's AI model, at the request of FrUct1s.",
+    "Description": "For minions, mounts, emotes, cards, orchestrion rolls and everything else you unlock once. Works in all bags, the company chest, shops and on the market board.\n\nAI (Copilot): Claude writes the code and made the images. FrUct1s plans, reviews and tests.",
     "RepoUrl": "https://github.com/FrUct1s/BagCheckmarks",
     "IconUrl": "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/icon.png",
     "ImageUrls": [
-      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/overview.png",
-      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/shop-golden.png",
-      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/shop-green.png"
+      "https://raw.githubusercontent.com/FrUct1s/BagCheckmarks/main/images/overview.png"
     ],
     "ApplicableVersion": "any",
     "Tags": [
@@ -36,15 +34,15 @@
     "Changelog": "In bags, the glowing border is now behind the item count and has a thin, faint line at the bottom, so the number is easy to read. New pictures of all colors in the plugin installer.\n",
     "AssemblyVersion": "1.2.3.0",
     "DalamudApiLevel": 15,
-    "DownloadCount": 31,
+    "DownloadCount": 38,
     "LastUpdate": 1798279790,
     "DownloadLinkInstall": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.3.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.4.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/FrUct1s/BagCheckmarks/releases/download/v1.2.8.0/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "TestingAssemblyVersion": "1.2.4.0",
+    "TestingAssemblyVersion": "1.2.8.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "Needs less processing power: the plugin now remembers what it found out about your items instead of checking everything again for every frame, and does nothing for closed windows and unused rows.\n"
+    "TestingChangelog": "Needs less processing power. Shorter description, one picture of everything and an AI declaration in the plugin installer.\n"
   }
 ]

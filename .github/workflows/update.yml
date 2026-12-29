@@ -1,4 +1,4 @@
-# Written by Claude, Anthropic's AI model. See README.md.
+# AI declaration: Copilot. Claude (Anthropic) writes, FrUct1s plans, reviews and tests. See README.md.
 #
 # Once an hour, and after every change, builds the website https://fruct1s.github.io/Plugins/
 # with a fresh repo.json: the newest versions and download counts of all plugins.

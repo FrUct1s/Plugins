@@ -1,6 +1,6 @@
 """Writes repo.json, the file Dalamud reads when someone adds this repository.
 
-Written by Claude, Anthropic's AI model. See README.md.
+AI declaration: Copilot. Claude (Anthropic) writes, FrUct1s plans, reviews and tests. See README.md.
 
 For every plugin in plugins.txt, it combines <Name>/<Name>.json (name, description, icon and
 so on) from the plugin's own repository with the GitHub releases there: the newest release for
