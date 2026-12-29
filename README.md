@@ -1,6 +1,6 @@
 # FrUct1s' Dalamud plugins
 
-<img src="https://img.shields.io/badge/game-Final_Fantasy_XIV-1f6feb" alt="game: Final Fantasy XIV"> <img src="https://img.shields.io/badge/plugins_for-Dalamud-d73a49" alt="plugins for: Dalamud"> <img src="https://img.shields.io/badge/also_for-ACT-e36209" alt="also for: ACT">
+<img src="https://img.shields.io/badge/game-Final_Fantasy_XIV-1f6feb" alt="game: Final Fantasy XIV"> <img src="https://img.shields.io/badge/plugins_for-Dalamud-d73a49" alt="plugins for: Dalamud"> <img src="https://img.shields.io/badge/also_for-ACT-e36209" alt="also for: ACT"> <a href="https://discord.com/users/73709835916414976"><img src="https://img.shields.io/badge/Discord-fruct1s-5865F2?logo=discord&logoColor=white" alt="Discord: fruct1s"></a>
 
 <p><img src="images/rainbow-line.svg" width="100%" height="4" alt=""></p>
 
