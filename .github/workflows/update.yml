@@ -1,37 +1,45 @@
 # Written by Claude, Anthropic's AI model. See README.md.
 #
-# Once an hour, and when the list of plugins changes, copies the newest versions
-# and download counts of all plugins into repo.json and publishes it at https://fruct1s.github.io/Plugins/repo.json.
-name: Update repo.json
+# Once a day, and after every change, builds the website https://fruct1s.github.io/Plugins/
+# with a fresh repo.json: the newest versions and download counts of all plugins.
+# It publishes the result directly, without a commit.
+name: Publish the plugin list
 
 on:
   schedule:
-    - cron: "41 * * * *"
+    - cron: "41 5 * * *"
   push:
     branches: [main]
-    paths: [plugins.txt, update.py]
+  # GitHub's own website build, if it is on, would publish the repo.json from the repository.
+  # This runs after it and publishes the fresh one again.
+  page_build:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
+  id-token: write # publish the website
+  actions: write # keep the daily run alive
 
 concurrency: repo-json
 
 jobs:
-  update:
+  publish:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-      - run: |
-          python3 update.py
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add repo.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Update repo.json"
-          git push
-          # GitHub doesn't publish the website by itself after a push from a workflow.
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - run: python3 update.py
+      - uses: actions/jekyll-build-pages@v1
+      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/deploy-pages@v5
+        id: publish
+      # GitHub turns off scheduled runs after 60 days without a commit. This resets that time.
+      - if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/enable"
