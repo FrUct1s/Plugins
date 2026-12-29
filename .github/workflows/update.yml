@@ -1,11 +1,13 @@
-# Once an hour, and after every change, builds the website https://fruct1s.github.io/Plugins/
+# About once an hour, and after every change, builds the website https://fruct1s.github.io/Plugins/
 # with a fresh repo.json: the newest versions and download counts of all plugins.
 # It publishes the result directly, without a commit.
 name: Publish the plugin list
 
 on:
   schedule:
-    - cron: "41 * * * *"
+    # GitHub skips most scheduled runs: with one start an hour, only about one in six ran.
+    # So there are six. A run that finds nothing new stops after a few seconds.
+    - cron: "7,17,27,37,47,57 * * * *"
   push:
     branches: [main]
   # GitHub's own website build, if it is on, would publish the repo.json from the repository.
@@ -34,9 +36,22 @@ jobs:
         with:
           ref: main
       - run: python3 update.py
+      - name: Is there anything new?
+        id: check
+        run: |
+          curl -fsSL "https://fruct1s.github.io/Plugins/repo.json?$GITHUB_RUN_ID" -o live.json || true
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && cmp -s live.json repo.json; then
+            echo "Nothing new."
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+          rm -f live.json
       - uses: actions/jekyll-build-pages@v1
+        if: steps.check.outputs.publish
       - uses: actions/upload-pages-artifact@v5
+        if: steps.check.outputs.publish
       - uses: actions/deploy-pages@v5
+        if: steps.check.outputs.publish
         id: publish
       # GitHub turns off scheduled runs after 60 days without a commit. This resets that time.
       - if: github.event_name == 'schedule'
