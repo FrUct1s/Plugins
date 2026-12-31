@@ -1,4 +1,4 @@
-"""Writes repo.json, the file Dalamud reads when someone adds this repository.
+"""Writes .github/website/repo.json, the file Dalamud reads when someone adds this repository.
 
 For every plugin in plugins.txt, it combines <Name>/<Name>.json (name, description, icon and
 so on) from the plugin's own repository with the GitHub releases there: the newest release for
@@ -12,7 +12,8 @@ import subprocess
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+SCRIPTS = Path(__file__).resolve().parent
+REPO_JSON = SCRIPTS.parent / "website" / "repo.json"
 ZIP = "latest.zip"
 
 
@@ -78,9 +79,9 @@ def entry(repo):
     return plugin
 
 
-plugins = [entry(repo) for repo in (ROOT / "plugins.txt").read_text(encoding="utf-8").split()]
+plugins = [entry(repo) for repo in (SCRIPTS / "plugins.txt").read_text(encoding="utf-8").split()]
 
-(ROOT / "repo.json").write_text(
+REPO_JSON.write_text(
     json.dumps(plugins, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
 )
 

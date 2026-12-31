@@ -1,6 +1,7 @@
 # About once an hour, and after every change, builds the website https://fruct1s.github.io/Plugins/
 # with a fresh repo.json: the newest versions and download counts of all plugins.
 # It publishes the result directly, without a commit.
+# In the repository's settings, Pages > Source has to be "GitHub Actions".
 name: Publish the plugin list
 
 on:
@@ -10,9 +11,6 @@ on:
     - cron: "7,17,27,37,47,57 * * * *"
   push:
     branches: [main]
-  # GitHub's own website build, if it is on, would publish the repo.json from the repository.
-  # This runs after it and publishes the fresh one again.
-  page_build:
   workflow_dispatch:
 
 permissions:
@@ -35,19 +33,23 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
-      - run: python3 update.py
+      - run: python3 .github/scripts/update.py
       - name: Is there anything new?
         id: check
         run: |
           curl -fsSL "https://fruct1s.github.io/Plugins/repo.json?$GITHUB_RUN_ID" -o live.json || true
-          if [ "$GITHUB_EVENT_NAME" = schedule ] && cmp -s live.json repo.json; then
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && cmp -s live.json .github/website/repo.json; then
             echo "Nothing new."
           else
             echo "publish=true" >> "$GITHUB_OUTPUT"
           fi
-          rm -f live.json
+      # The website builder needs everything in one folder.
+      - run: cp -r README.md LICENSE images .github/website/
+        if: steps.check.outputs.publish
       - uses: actions/jekyll-build-pages@v1
         if: steps.check.outputs.publish
+        with:
+          source: .github/website
       - uses: actions/upload-pages-artifact@v5
         if: steps.check.outputs.publish
       - uses: actions/deploy-pages@v5
