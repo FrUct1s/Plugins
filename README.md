@@ -16,7 +16,7 @@ All my **[Dalamud](https://github.com/goatcorp/Dalamud)** plugins for Final Fant
 3. Type `/xlplugins`, search for the plugin and install it.
 
 > [!NOTE]
-> **AI ([Copilot](https://ai-declaration.md/)):** Claude writes most of the code, and **[FrUct1s](https://github.com/FrUct1s)** plans, reviews and tests. Images/Icons are generated. In the ACT plugin, this is only about the changes to the original.
+> **AI ([Copilot](https://ai-declaration.md/)):** **[FrUct1s](https://github.com/FrUct1s)** and Claude create the code together. Images/Icons are generated. In the ACT plugin, this is only about the changes to the original.
 
 ## Dalamud plugins
 
